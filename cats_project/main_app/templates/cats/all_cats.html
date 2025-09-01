@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+
+{% block content %}
+    <h1>All cats</h1>
+    {% for cat in cats %}
+        <h2>{{ cat.name }}</h2>
+        <a href="{% url 'cat_details' cat.id %}">Details</a>
+        <a href="{% url 'cat_update' cat.id %}">Update</a>
+        <a href="{% url 'cat_delete' cat.id %}">Delete</a>
+    {% endfor %}
+{% endblock %}

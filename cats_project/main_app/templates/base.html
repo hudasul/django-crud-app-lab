@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cat App</title>
+</head>
+<body>
+    <nav>
+        {% block nav %}
+            <a href="{% url 'home_page' %}">HomePage</a>
+            <a href="{% url 'cats_list' %}">All Cats</a>
+            <a href="{% url 'create_cat' %}">Create Cat</a>
+            <a href="{% url 'vets_list' %}">All Vets</a>
+            <a href="{% url 'create_vet' %}">Create Vet</a>
+
+        {% endblock %}
+    </nav>
+
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+</body>
+</html>
